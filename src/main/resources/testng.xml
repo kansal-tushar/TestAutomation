@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AR Automation Suite">
+
+    <listeners>
+        <listener class-name="org.qa.listener.ExtentListener"/>
+    </listeners>
+
+    <test name="Automation Tests">
+        <classes>
+            <class name="org.qa.testcases.LoginPageTest"/>
+            <class name="org.qa.testcases.HomePageTest"/>
+        </classes>
+    </test>
+
+</suite>
